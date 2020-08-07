@@ -7,7 +7,7 @@ FOCUS | STUDY | CODE
 Go | AWS | Docker
 
 ### Go  
-Go Personal Roadmap Round 1 
+[Go Personal Roadmap Round 1](https://github.com/8luebottle/8luebottle/wiki/Go)
 
 ### AWS  
 ### Docker  
