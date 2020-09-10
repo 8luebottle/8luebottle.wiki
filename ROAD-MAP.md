@@ -1,8 +1,9 @@
 # Being productive developer 
-FOCUS | STUDY | CODE 
+[FOCUS](#focus) | [STUDY](#study) | [CODE](#code) | [READ](#read)
+
 
 ## Focus
-**🎯 Set focus to a specific fields**  
+**🎯 &nbsp; Set focus to a specific fields**  
 
 Go | AWS | Docker
 
@@ -14,18 +15,18 @@ Go | AWS | Docker
 
 
 ## Study
-**👩‍🏫 Study in my spare time**
+**👩‍🏫 &nbsp; Study in my spare time**
 
 ## Code
-**👩‍💻 Code everyday**  
+**👩‍💻 &nbsp; Code everyday**  
 
 Git Gardener   
 
-<img width="850" alt="My Garden" src="https://user-images.githubusercontent.com/48475824/89615375-70bddc00-d8c1-11ea-9fbe-f20425d91db4.png">
+<img width="850" alt="My Garden" src="https://user-images.githubusercontent.com/48475824/92774644-a41beb00-f3d8-11ea-8ab0-17a77c087e0d.png">
 
 
-
-
+## Read
+Article | Blog | [Book](https://github.com/8luebottle/Dev-Bookshelf)
 
 ***
 
