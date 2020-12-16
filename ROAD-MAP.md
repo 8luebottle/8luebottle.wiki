@@ -22,7 +22,7 @@ Go | AWS | Docker
 
 Git Gardener   
 
-<img width="850" alt="My Garden" src="https://user-images.githubusercontent.com/48475824/92774644-a41beb00-f3d8-11ea-8ab0-17a77c087e0d.png">
+<img width="850" alt="My Garden" src="https://user-images.githubusercontent.com/48475824/102301416-197bf680-3f9a-11eb-985b-4c01b60dc462.png">
 
 
 ## Read
